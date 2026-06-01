@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XM Transport Logistics | Xakwa & Malaza</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Structural Navigation Header -->
+    <header class="site-header">
+        <div class="container header-wrap">
+            <div class="logo-block">
+                <span class="logo-main">XM</span>
+                <span class="logo-sub">XAKWA & MALAZA<br><small>TRANSPORT LOGISTICS</small></span>
+            </div>
+            <nav class="main-nav">
+                <a href="#services">Services</a>
+                <a href="#calculator">Freight Rates</a>
+                <a href="#about">About</a>
+                <a href="#contact" class="btn btn-secondary">Client Portal</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Industrial Hero Entry Display Matrix -->
+    <section class="hero-viewport">
+        <div class="container hero-grid">
+            <div class="hero-text-panel">
+                <h1>MOVING INDUSTRIAL BUSINESS FORWARD.</h1>
+                <p>High-capacity, secure, and precise cross-border supply chain operations managed under rigorous asset monitoring constraints.</p>
+                
+                <!-- Classic Consignment/Tracking Utility Interface -->
+                <div class="tracking-terminal">
+                    <h3>CONSIGNMENT TRACKING INTERFACE</h3>
+                    <form id="tracking-form" class="tracking-input-row">
+                        <input type="text" id="waybill-input" placeholder="Enter Waybill or Consignment Ref (e.g., XM-9482)" required>
+                        <button type="submit" class="btn btn-primary">Locate Fleet Asset</button>
+                    </form>
+                    <div id="tracking-output" class="tracking-status-box hidden"></div>
+                </div>
+            </div>
+            <div class="hero-graphic-panel">
+                <div class="industrial-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet High-Capacity Matrix Stats -->
+    <section class="metrics-bar">
+        <div class="container metrics-grid">
+            <div class="metric-card">
+                <span class="metric-value">45+</span>
+                <span class="metric-label">Active Fleet Units</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-value">99.4%</span>
+                <span class="metric-label">On-Time Delivery Rate</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-value">24/7</span>
+                <span class="metric-label">Control Room Oversight</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Freight Rate Valuation Matrix Engine -->
+    <section id="calculator" class="calculator-section">
+        <div class="container">
+            <div class="section-title-block">
+                <h2>FREIGHT RATE ENGINE</h2>
+                <p>Calculate transparent base transport logistics operational estimates instantly based on load specs and transit distances.</p>
+            </div>
+            
+            <div class="calculator-grid">
+                <!-- Parameters Column Form Framework -->
+                <div class="calculator-inputs-panel">
+                    <div class="form-element-group">
+                        <label for="distance-range">Transit Distance: <span id="distance-display">250</span> miles</label>
+                        <input type="range" id="distance-range" min="10" max="1000" value="250" step="5">
+                    </div>
+
+                    <div class="form-element-group">
+                        <label for="weight-range">Shipment Mass: <span id="weight-display">2,000</span> lbs</label>
+                        <input type="range" id="weight-range" min="100" max="10000" value="2000" step="100">
+                    </div>
+
+                    <div class="form-element-group">
+                        <label for="freight-type">Fleet Configuration Matrix</label>
+                        <select id="freight-type">
+                            <option value="dry-van" data-multiplier="1.0">Standard Dry Van Fleet</option>
+                            <option value="flatbed" data-multiplier="1.2">Heavy Flatbed / Tri-Axle Platform</option>
+                            <option value="reefer" data-multiplier="1.45">Refrigerated High-Value Cold Chain</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Financial Valuation Realtime Data Output Card -->
+                <div class="calculator-output-panel">
+                    <h3>ESTIMATED SHIPPING QUOTATION</h3>
+                    <hr class="panel-divider">
+                    <div class="cost-breakdown-row">
+                        <span>Base Freight Handling Surcharge:</span>
+                        <span id="breakdown-base">$150.00</span>
+                    </div>
+                    <div class="cost-breakdown-row">
+                        <span>Distance Logistics Rate:</span>
+                        <span id="breakdown-distance">$625.00</span>
+                    </div>
+                    <div class="cost-breakdown-row">
+                        <span>Mass Variable Surcharge:</span>
+                        <span id="breakdown-weight">$100.00</span>
+                    </div>
+                    <hr class="panel-divider">
+                    <div class="total-valuation-row">
+                        <span>Total Operational Cost:</span>
+                        <span id="breakdown-total">$875.00</span>
+                    </div>
+                    <button class="btn btn-primary btn-block">Confirm Matrix & Book Shipment</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

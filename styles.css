@@ -1,0 +1,412 @@
+/* Industrial Logistics Design Token Variables */
+:root {
+    --color-primary: #0B2545;      /* Deep Industrial Navy */
+    --color-secondary: #134074;    /* Steel Blue Accent Layer */
+    --color-accent: #F4A261;       /* Safety Amber Operational Alert */
+    --color-dark: #081426;         /* Obsidian Logistics Foundation Text */
+    --color-light: #EEF4F8;        /* Clear Freight Document Sheet Base */
+    --color-white: #FFFFFF;
+    --font-sans: 'Inter', sans-serif;
+    --font-heading: 'Roboto Condensed', sans-serif;
+    --transition-standard: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Reset Constraints & Basic Layout Bounds */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--color-white);
+    color: var(--color-dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Structural Navigation Bar Handling */
+.site-header {
+    background-color: var(--color-primary);
+    border-bottom: 4px solid var(--color-secondary);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-block {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-main {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--color-white);
+    letter-spacing: -1px;
+    background-color: var(--color-secondary);
+    padding: 4px 12px;
+    border-radius: 4px;
+    border-left: 4px solid var(--color-accent);
+}
+
+.logo-sub {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--color-light);
+    letter-spacing: 1px;
+    line-height: 1.1;
+}
+
+.logo-sub small {
+    color: var(--color-accent);
+    font-weight: 400;
+    font-size: 0.7rem;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.main-nav a {
+    color: var(--color-light);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transition-standard);
+}
+
+.main-nav a:hover {
+    color: var(--color-accent);
+}
+
+/* Button UI Components System */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: var(--transition-standard);
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--color-accent);
+    color: var(--color-dark);
+}
+
+.btn-primary:hover {
+    background-color: #e78b43;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid var(--color-accent);
+    color: var(--color-accent) !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-accent);
+    color: var(--color-dark) !important;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin-top: 16px;
+}
+
+/* Hero Section Structural Grid Geometry */
+.hero-viewport {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.hero-text-panel h1 {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+}
+
+.hero-text-panel p {
+    font-size: 1.1rem;
+    color: #a5bccc;
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+.hero-graphic-panel {
+    height: 420px;
+    background-image: url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&q=80&w=800');
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+    border-bottom: 8px solid var(--color-secondary);
+    position: relative;
+}
+
+.industrial-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(45deg, rgba(11,37,69,0.4) 0%, rgba(8,20,38,0.1) 100%);
+}
+
+/* Tracking Processing Terminal Element Block */
+.tracking-terminal {
+    background-color: var(--color-primary);
+    border: 2px solid var(--color-secondary);
+    border-left: 6px solid var(--color-accent);
+    padding: 24px;
+    border-radius: 0 4px 4px 0;
+}
+
+.tracking-terminal h3 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    color: var(--color-light);
+}
+
+.tracking-input-row {
+    display: flex;
+    gap: 8px;
+}
+
+.tracking-input-row input {
+    flex: 1;
+    background-color: var(--color-dark);
+    border: 1px solid var(--color-secondary);
+    padding: 14px;
+    color: var(--color-white);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    border-radius: 4px;
+}
+
+.tracking-input-row input:focus {
+    outline: 2px solid var(--color-accent);
+}
+
+.tracking-status-box {
+    margin-top: 16px;
+    padding: 12px;
+    background-color: var(--color-dark);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    border-left: 3px solid #4CAF50;
+}
+
+.hidden { display: none !important; }
+
+/* Metrics Layer Structural Grid Row */
+.metrics-bar {
+    background-color: var(--color-light);
+    border-bottom: 1px solid #d3e2ee;
+    padding: 32px 0;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+}
+
+.metric-card {
+    border-right: 1px solid #c2d5e5;
+}
+
+.metric-card:last-child {
+    border-right: none;
+}
+
+.metric-value {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    line-height: 1;
+}
+
+.metric-label {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: var(--color-secondary);
+}
+
+/* Freight Rate Numerical Form Engine Layout */
+.calculator-section {
+    padding: 80px 0;
+    background-color: #fafbfc;
+}
+
+.section-title-block {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.section-title-block h2 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    color: var(--color-primary);
+    letter-spacing: -0.5px;
+}
+
+.section-title-block p {
+    color: #556b82;
+    max-width: 600px;
+    margin: 8px auto 0 auto;
+}
+
+.calculator-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.calculator-inputs-panel {
+    background-color: var(--color-white);
+    border: 1px solid #e1e8ed;
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+}
+
+.form-element-group {
+    margin-bottom: 32px;
+}
+
+.form-element-group:last-child {
+    margin-bottom: 0;
+}
+
+.form-element-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.form-element-group label span {
+    color: var(--color-secondary);
+    font-weight: 800;
+}
+
+.form-element-group input[type="range"] {
+    width: 100%;
+    accent-color: var(--color-accent);
+    cursor: pointer;
+}
+
+.form-element-group select {
+    width: 100%;
+    padding: 14px;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    border: 1px solid #ccd6dd;
+    border-radius: 4px;
+    background-color: var(--color-white);
+    color: var(--color-dark);
+}
+
+.calculator-output-panel {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 40px;
+    border-radius: 4px;
+    border-top: 6px solid var(--color-accent);
+}
+
+.calculator-output-panel h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+}
+
+.panel-divider {
+    border: 0;
+    height: 1px;
+    background-color: var(--color-secondary);
+    margin: 20px 0;
+}
+
+.cost-breakdown-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    font-size: 0.95rem;
+    color: #a5bccc;
+}
+
+.total-valuation-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 24px 0;
+}
+
+.total-valuation-row span:first-child {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+#breakdown-total {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: var(--color-accent);
+    font-weight: 700;
+}
+
+/* Simple Responsive Adaptations */
+@media (max-width: 900px) {
+    .hero-grid, .calculator-grid, .metrics-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-grid { gap: 40px; }
+    .hero-graphic-panel { display: none; }
+    .metric-card { border-right: none; border-bottom: 1px solid #c2d5e5; padding: 16px 0; }
+    .metric-card:last-child { border-bottom: none; }
+}
